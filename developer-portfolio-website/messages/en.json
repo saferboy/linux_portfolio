@@ -1,0 +1,96 @@
+{
+  "header": {
+    "brand": "safer@portfolio:~$",
+    "nav": {
+      "about": "ls about",
+      "projects": "cat projects",
+      "articles": "vim articles",
+      "contact": "mail -s contact"
+    }
+  },
+  "hero": {
+    "name": "Mukhtor Saparboev",
+    "boot": "System boot: OK",
+    "loading": "Loading portfolio.exe...",
+    "ready": "Ready.",
+    "output": "OUTPUT:",
+    "role": "role:",
+    "roleValue": "Backend Engineer",
+    "stack": "stack:",
+    "status": "status:",
+    "statusValue": "Available for work",
+    "contactBtn": "./contact.sh",
+    "projectsBtn": "ls -la projects/"
+  },
+  "about": {
+    "command": "ls about/",
+    "displaying": "Displaying contents...",
+    "readmeFile": "README.md",
+    "heading": "# About Me",
+    "bio1": "Mid-level backend developer with 5 years of experience building reliable and scalable server applications and APIs. I specialize in Node.js, TypeScript, PostgreSQL and modern backend technologies, with a strong focus on high performance, security and clean architecture.",
+    "bio2": "Beyond writing code, I study backend architectures, analyze open source projects and experiment with new technologies. Continuous learning, gaining hands-on experience and sharing knowledge with others are key parts of my professional growth.",
+    "skillsFile": "skills.json",
+    "linksFile": "links.txt"
+  },
+  "projects": {
+    "command": "ls -la projects/",
+    "total": "total {count} directories",
+    "techStack": "### Tech Stack",
+    "statusLabel": "### Status",
+    "viewSource": "[view source]",
+    "liveDemo": "[live demo]",
+    "descriptions": {
+      "taskflow": "Real-time collaborative project management tool with websocket integration",
+      "devhub": "Community platform for developers to showcase projects and connect",
+      "moodtrack": "Personal mood and habit tracking with data visualization and insights",
+      "codesnippets": "Personal code snippet manager with syntax highlighting and smart search"
+    }
+  },
+  "articles": {
+    "command": "vim articles/",
+    "opening": "Opening in read-only mode...",
+    "footer": ":q to exit | :w to save (disabled)",
+    "readTime": "{time} read",
+    "items": [
+      {
+        "title": "Building Accessible React Components",
+        "excerpt": "A practical guide to creating React components that work for everyone, with real-world examples and testing strategies."
+      },
+      {
+        "title": "TypeScript Tips for Better DX",
+        "excerpt": "Advanced TypeScript patterns that will make your developer experience smoother and your codebase more maintainable."
+      },
+      {
+        "title": "State Management in 2024",
+        "excerpt": "Comparing modern state management solutions in React. When to use Context, Zustand, or server state."
+      },
+      {
+        "title": "The Joy of Small Projects",
+        "excerpt": "Why building small, focused projects is the best way to learn new technologies and stay creative."
+      }
+    ]
+  },
+  "contact": {
+    "command": "mail --help",
+    "displaying": "Displaying contact information...",
+    "emailLabel": "EMAIL:",
+    "locationLabel": "LOCATION:",
+    "locationValue": "Uzbekistan, Xorazm",
+    "availabilityLabel": "AVAILABILITY:",
+    "availabilityValue": "Open to opportunities",
+    "terminalTitle": "contact.terminal - Interactive session",
+    "placeholder": "mail -s 'Your message subject' -b 'Your message here'",
+    "footerHint": "Type your message and press Enter to send",
+    "sending": "Sending message...",
+    "success": "✓ Message sent successfully!",
+    "commandError": "Command not found. Try: mail -s 'subject' -b 'message'"
+  },
+  "footer": {
+    "copyright": "© {year} {name}",
+    "uptime": "System uptime: {date} · All systems operational",
+    "about": "[about]",
+    "projects": "[projects]",
+    "articles": "[articles]",
+    "contact": "[contact]"
+  }
+}

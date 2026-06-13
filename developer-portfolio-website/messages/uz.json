@@ -1,0 +1,96 @@
+{
+  "header": {
+    "brand": "safer@portfolio:~$",
+    "nav": {
+      "about": "ls haqida",
+      "projects": "cat loyihalar",
+      "articles": "vim maqolalar",
+      "contact": "mail -s aloqa"
+    }
+  },
+  "hero": {
+    "name": "Muxtor Saparboyev",
+    "boot": "Tizim yuklandi: OK",
+    "loading": "portfolio.exe yuklanmoqda...",
+    "ready": "Tayyor.",
+    "output": "NATIJA:",
+    "role": "lavozim:",
+    "roleValue": "Backend Engineer",
+    "stack": "texnologiyalar:",
+    "status": "holat:",
+    "statusValue": "Ish uchun ochiq",
+    "contactBtn": "./aloqa.sh",
+    "projectsBtn": "ls -la loyihalar/"
+  },
+  "about": {
+    "command": "ls haqida/",
+    "displaying": "Ma'lumotlar ko'rsatilmoqda...",
+    "readmeFile": "README.md",
+    "heading": "# Men Haqimda",
+    "bio1": "5 yillik tajribaga ega o'rta darajali backend dasturchi bo'lib, ishonchli va masshtablanuvchi server ilovalari hamda API'lar ishlab chiqaman. Node.js, TypeScript, PostgreSQL va zamonaviy backend texnologiyalariga ixtisoslashganman, yuqori unumdorlik, xavfsizlik va toza arxitekturaga alohida e'tibor qarataman.",
+    "bio2": "Kod yozishdan tashqari, backend arxitekturalarini o'rganaman, ochiq manba loyihalarni tahlil qilaman va yangi texnologiyalarni sinab ko'raman. Doimiy o'rganish, amaliy tajriba orttirish va bilimlarni boshqalar bilan ulashish mening professional rivojlanishimning muhim qismidir.",
+    "skillsFile": "ko'nikmalar.json",
+    "linksFile": "havolalar.txt"
+  },
+  "projects": {
+    "command": "ls -la loyihalar/",
+    "total": "jami {count} ta loyiha",
+    "techStack": "### Texnologiyalar",
+    "statusLabel": "### Holat",
+    "viewSource": "[kodni ko'rish]",
+    "liveDemo": "[jonli demo]",
+    "descriptions": {
+      "taskflow": "WebSocket integratsiyali real vaqtda hamkorlikda loyiha boshqarish vositasi",
+      "devhub": "Dasturchilarga loyihalarini namoyish etish va ulanish uchun hamjamiyat platformasi",
+      "moodtrack": "Ma'lumotlarni vizualizatsiya va tahlil qilish bilan shaxsiy kayfiyat va odatlarni kuzatish",
+      "codesnippets": "Sintaksis ajratish va aqlli qidirish bilan shaxsiy kod parchasi menejeri"
+    }
+  },
+  "articles": {
+    "command": "vim maqolalar/",
+    "opening": "Faqat o'qish rejimida ochilmoqda...",
+    "footer": ":q chiqish uchun | :w saqlash (o'chirilgan)",
+    "readTime": "{time} o'qish",
+    "items": [
+      {
+        "title": "Qulay React Komponentlar Yaratish",
+        "excerpt": "Hamma uchun ishlaydigan React komponentlar yaratishning amaliy qo'llanmasi, real misollar va test strategiyalari bilan."
+      },
+      {
+        "title": "Yaxshiroq DX uchun TypeScript Maslahatlari",
+        "excerpt": "Dasturchi tajribangizni yanada qulay va kodni yanada qo'llab-quvvatlanadigan qiladigan ilg'or TypeScript naqshlari."
+      },
+      {
+        "title": "2024-yilda Holat Boshqaruvi",
+        "excerpt": "React-da zamonaviy holat boshqaruvi yechimlarini solishtirish. Context, Zustand yoki server holatini qachon ishlatish kerak."
+      },
+      {
+        "title": "Kichik Loyihalarning Quvonchi",
+        "excerpt": "Nima uchun kichik, yo'naltirilgan loyihalar qurish yangi texnologiyalarni o'rganish va ijodiy bo'lib qolishning eng yaxshi usuli."
+      }
+    ]
+  },
+  "contact": {
+    "command": "mail --yordam",
+    "displaying": "Aloqa ma'lumotlari ko'rsatilmoqda...",
+    "emailLabel": "ELEKTRON POCHTA:",
+    "locationLabel": "JOYLASHUV:",
+    "locationValue": "O'zbekiston, Xorazm",
+    "availabilityLabel": "MAVJUDLIK:",
+    "availabilityValue": "Imkoniyatlarga ochiq",
+    "terminalTitle": "aloqa.terminal - Interaktiv sessiya",
+    "placeholder": "mail -s 'Xabar mavzusi' -b 'Xabar matni'",
+    "footerHint": "Xabar yozing va yuborish uchun Enter bosing",
+    "sending": "Xabar yuborilmoqda...",
+    "success": "✓ Xabar muvaffaqiyatli yuborildi!",
+    "commandError": "Buyruq topilmadi. Sinab ko'ring: mail -s 'mavzu' -b 'xabar'"
+  },
+  "footer": {
+    "copyright": "© {year} {name}",
+    "uptime": "Tizim ishlash vaqti: {date} · Barcha tizimlar ishlayapti",
+    "about": "[haqida]",
+    "projects": "[loyihalar]",
+    "articles": "[maqolalar]",
+    "contact": "[aloqa]"
+  }
+}
